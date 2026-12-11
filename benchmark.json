@@ -1,0 +1,26 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "image_bytes": 34089472,
+  "seconds": [
+    0.05382939999981318,
+    0.050839499999710824,
+    0.050405900001351256,
+    0.052029800001037074,
+    0.048840700001164805
+  ],
+  "median_seconds": 0.050839499999710824,
+  "image_sha256": "c45c9954d2f7e9a79f984adddc13ebc801a0336249856bafe685046a8b63b7f9",
+  "candidate": {
+    "slot": 0,
+    "name": "?EPORT.TXT",
+    "deleted": true,
+    "start_cluster": 3,
+    "size": 7,
+    "status": "candidate_contiguous_unverified",
+    "offset": 541184,
+    "sha256": "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c",
+    "output": "deleted_000000.bin"
+  },
+  "jpeg_candidates": 1
+}
